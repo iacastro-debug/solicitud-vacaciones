@@ -1,0 +1,88 @@
+/* Configuración del fondo general */
+.root {
+    -fx-background-color: #f8fafc; /* Fondo limpio */
+    -fx-font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+}
+
+/* Cabecera elegante con degradado PÚRPURA CORPORATIVO */
+.cabecera {
+    -fx-background-color: linear-gradient(to right, #4c1d95, #6d28d9); /* Degradado Violeta Profesional */
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 4);
+}
+
+.label-titulo {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+/* Contenedor del formulario central (Tarjeta flotante) */
+.formulario-central {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.04), 15, 0, 0, 5);
+}
+
+/* Color de los textos de las etiquetas */
+.formulario-central .label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #555d6d; 
+    -fx-font-weight: 600;
+}
+
+/* Cajas de texto con bordes suaves */
+.text-field {
+    -fx-font-size: 13px;
+    -fx-pref-width: 285px; 
+    -fx-padding: 7px 10px;
+    -fx-background-color: #fdfdfd;
+    -fx-border-color: #cbd5e1;
+    -fx-border-width: 1px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-text-fill: #1e293b;
+}
+
+/* Cuando haces clic para escribir, el cuadro brilla en VIOLETA */
+.text-field:focused {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #8b5cf6; 
+    -fx-effect: dropshadow(three-pass-box, rgba(139, 92, 246, 0.25), 8, 0, 0, 0);
+}
+
+/* Panel inferior para la botonera */
+.panel-botones {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1px 0 0 0; 
+}
+
+/* Botones modernos redondeados */
+.button {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 30px; 
+    -fx-cursor: hand;
+    -fx-background-radius: 8px;
+}
+
+/* Botón Guardar - Ahora combina con la app en Púrpura/Indigo */
+.btn-registrar {
+    -fx-background-color: #6366f1;
+    -fx-text-fill: white;
+}
+.btn-registrar:hover {
+    -fx-background-color: #4f46e5;
+}
+
+/* Botón Limpiar - Un gris oscuro elegante para no saturar de colores */
+.btn-limpiar {
+    -fx-background-color: #64748b;
+    -fx-text-fill: white;
+}
+.btn-limpiar:hover {
+    -fx-background-color: #475569;
+}
